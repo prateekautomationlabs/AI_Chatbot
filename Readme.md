@@ -12,7 +12,7 @@ A Streamlit-based chatbot app that supports both local (Ollama) and cloud (OpenA
 
 ### 1. Clone the repository
 ```sh
-git clone <your-repo-url>
+git clone https://github.com/prateekautomationlabs/AI_Chatbot.git
 cd <repo-folder>
 ```
 
