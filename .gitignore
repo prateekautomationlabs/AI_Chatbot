@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# SQLite database
+chat_history.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VSCode settings
+.vscode/
+
+# macOS system files
+.DS_Store
+
+# Python egg files
+*.egg-info/
+*.egg
+
+dist/
+build/
+
+# Logs
+*.log
+
+# Coverage reports
+htmlcov/
+.coverage
+
+# Test output
+*.pytest_cache/
+
+# Misc
+*.swp
+*.swo
