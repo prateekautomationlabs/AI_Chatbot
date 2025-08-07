@@ -45,3 +45,4 @@ htmlcov/
 # Misc
 *.swp
 *.swo
+chroma_langchain_db/
